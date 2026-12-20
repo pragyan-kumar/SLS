@@ -1,0 +1,24 @@
+# Gradle / Android build outputs
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/app/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Keystores & secrets
+*.jks
+*.keystore
+keystore.properties
+
+# Large optional downloaded model assets (fetched automatically in CI)
+app/src/main/assets/*.task
+app/src/main/assets/*.tflite

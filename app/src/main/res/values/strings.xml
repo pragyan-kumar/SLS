@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SPECTER SLS</string>
+    <string name="app_subtitle">Structured Light Sensor Console</string>
+    <string name="disclaimer_short">CV interpretation only — not verified paranormal evidence.</string>
+    <string name="disclaimer_full">SPECTER SLS analyzes only data available from your device camera and sensors. All skeletal figures, contours, motion regions, depth maps, and simulated thermal overlays are interpretations produced by computer vision algorithms and do not constitute verified evidence of paranormal entities.</string>
+</resources>
