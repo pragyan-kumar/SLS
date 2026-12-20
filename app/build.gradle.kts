@@ -60,6 +60,13 @@ android {
         resources {
             excludes += "/META-INF/{AL2.0,LGPL2.1}"
         }
+        jniLibs {
+            pickFirsts += listOf(
+                "**/libtensorflowlite_jni.so",
+                "**/libtensorflowlite_gpu_jni.so",
+                "**/libtensorflowlite_c.so"
+            )
+        }
     }
 }
 
