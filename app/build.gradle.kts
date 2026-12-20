@@ -95,7 +95,7 @@ dependencies {
 
     // Computer Vision & ML
     implementation(libs.mediapipe.tasks.vision)
-    implementation(libs.mlkit.object.detection)
+    implementation(libs.mlkit.obj.detection)
     implementation(libs.tensorflow.lite)
     implementation(libs.tensorflow.lite.gpu)
 
